@@ -1,19 +1,18 @@
 # Portfolio · Diego Delgado Lerma
 
-Web-galería de Diego Delgado Lerma, periodista y fotógrafo. Estética de funcionalismo alemán / Bauhaus: tipografía Jost (heredera de Futura), retícula de 12 columnas, pared de galería y rojo-azul-amarillo solo como señal de categoría (triángulo amarillo = carreras, cuadrado rojo = conciertos, círculo azul = coberturas).
+Web-galería de Diego Delgado Lerma, periodista y fotógrafo. Estética de funcionalismo alemán / Bauhaus: tipografía Jost (heredera de Futura), retícula de 12 columnas y pared de galería. La sección **Fotografía** es una sala oscura con portada a sangre y tres categorías (carreras, conciertos, coberturas); **Ver todas las fotografías en alta calidad** abre el archivo completo (`#/archivo`) con visor a 3000 px.
 
 ## Estructura
 
 ```
-index.html                 web pública (una sola página + salas por colección: #/coleccion/<id>)
+index.html                 web pública (inicio + #/fotografia/<categoría>, #/coleccion/<id>, #/archivo)
 admin/index.html           panel de administración (misma tipografía y retícula)
 content/content.json       TODO el contenido: portada, salas, colecciones, escritos, trayectoria, contacto
 assets/css/site.css        sistema visual compartido
 assets/css/admin.css       piezas propias del panel
 assets/js/site.js          pinta la web a partir de content.json
-assets/js/bauhaus3d.js     composición 3D de la portada (three.js por CDN; si falla queda un SVG)
 assets/js/admin.js         editor + publicación en GitHub
-assets/img/obra/           fotografías
+assets/img/obra/           fotografías (hd/ = versiones de 3000 px para el archivo)
 ```
 
 Sin dependencias ni compilación: es HTML, CSS y JS estático. Vercel lo sirve tal cual.
@@ -29,7 +28,7 @@ python -m http.server 4173
 ## Cómo edita Diego la web
 
 1. Entra en `/admin/`.
-2. Edita en las pestañas: **portada**, **salas** (categorías; se pueden crear más), **colecciones** (series de fotos: arrastra varias a la vez, se reducen a 2000 px; elige portada, pies y orden), **escritos**, **trayectoria**, **contacto**.
+2. Edita en las pestañas: **Portada** (incluye la portada de Fotografía y un enlace opcional a un archivo externo), **Categorías** (con imagen de portada; se pueden crear más), **Colecciones** (arrastra varias fotos a la vez, se reducen a 2400 px; elige portada, pies y orden), **Trabajos** (marca hasta 6 como *destacados*: salen primero en el orden de la lista), **Trayectoria**, **Contacto**.
 3. Todo se guarda solo como borrador en su navegador. **Vista previa** abre la web con el borrador.
 4. **Publicar** sube las fotos nuevas y `content.json` a GitHub en un único commit; Vercel redespliega en ~1 minuto.
 
@@ -47,3 +46,11 @@ Por defecto el panel apunta a `bontay2003/portfolio-diego`, rama `main` (editabl
 
 - Fotos de **carreras** (EnduroDesinquieto, motor) y de **coberturas**: las salas aparecen como «sala en montaje» hasta que se suban.
 - Piezas de **Diario AS** e **Infoperiodistas**: sus webs bloquean la búsqueda automática; añadir los enlaces desde el panel. La gala de los Premios Nacionales del Marketing 2024 figura como «enlace pendiente».
+
+## Formulario de peticiones
+
+El formulario de Contacto valida nombre, correo y mensaje. Sin configurar nada, abre el programa de correo del visitante con la petición ya redactada para `contact.email`. Para que las peticiones lleguen solas, crea un formulario gratuito en Formspree y pega su enlace (`https://formspree.io/f/…`) en **Contacto → Servicio del formulario**.
+
+## Trabajos destacados
+
+Ni El Generacional ni el resto de medios publican visitas o interacciones por artículo, así que el orden de «destacados» lo decide Diego desde el panel. La selección inicial (entrevistas y grandes directos) es provisional.

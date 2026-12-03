@@ -4,48 +4,48 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Diego Delgado Lerma — Periodista y fotógrafo</title>
-  <meta name="description" content="Diego Delgado Lerma, periodista y fotógrafo en Madrid. Carreras, conciertos y coberturas: fotografía, crónicas, entrevistas y reportajes.">
+  <meta name="description" content="Diego Delgado Lerma, periodista y fotógrafo en Madrid. Fotografía de carreras, conciertos y coberturas, y trabajos periodísticos.">
   <meta property="og:title" content="Diego Delgado Lerma — Periodista y fotógrafo">
-  <meta property="og:description" content="Carreras, conciertos y coberturas. Fotografía y periodismo desde Madrid.">
+  <meta property="og:description" content="Fotografía de carreras, conciertos y coberturas. Trabajos periodísticos desde Madrid.">
   <meta property="og:image" content="assets/img/obra/pignoise-7942.jpg">
   <meta name="theme-color" content="#f3f1ec">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/jost-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="content/content.json" as="fetch" crossorigin>
   <link rel="stylesheet" href="assets/css/site.css">
-  <script type="importmap">
-    { "imports": { "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js" } }
-  </script>
 </head>
 <body>
   <a class="skip" href="#main">Saltar al contenido</a>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="#/" aria-label="Diego Delgado Lerma, inicio"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><circle cx="11" cy="12" r="7" fill="#1d4f9e"/><rect x="16" y="15" width="11" height="11" fill="#d42a1e"/><polygon points="6,28 12,18 18,28" fill="#f0b414"/></svg><span class="brand-short">diego delgado</span><span class="brand-long">&nbsp;lerma</span></a>
+      <a class="brand" href="#/" aria-label="Diego Delgado Lerma, inicio"><span class="brand-full">Diego Delgado<span class="brand-long">&nbsp;Lerma</span></span><span class="brand-ini" aria-hidden="true">DDL</span></a>
       <nav class="nav" aria-label="Principal">
-        <a href="#exposicion">exposición</a>
-        <a href="#escritos">escritos</a>
-        <a href="#trayectoria">trayectoria</a>
-        <a href="#contacto">contacto</a>
+        <a href="#fotografia">Fotografía</a>
+        <a href="#trabajos">Trabajos<span class="nav-long">&nbsp;periodísticos</span></a>
+        <a href="#trayectoria">Trayectoria</a>
+        <a href="#contacto">Contacto</a>
       </nav>
     </div>
   </header>
 
   <main id="main" tabindex="-1">
-    <div class="state" role="status"><h1>abriendo sala…</h1><p>Cargando la exposición.</p></div>
+    <div class="state" role="status"><h1>Cargando…</h1><p>Abriendo el portfolio.</p></div>
   </main>
 
   <div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Visor de fotografía" hidden>
     <div class="viewer-bar">
       <span class="label" id="viewer-count"></span>
-      <button class="vbtn" id="viewer-close" type="button">cerrar <span aria-hidden="true">×</span></button>
+      <div class="viewer-nav">
+        <a class="vbtn" id="viewer-full" href="#" target="_blank" rel="noopener">Ver en alta calidad ↗</a>
+        <button class="vbtn" id="viewer-close" type="button">Cerrar <span aria-hidden="true">×</span></button>
+      </div>
     </div>
     <div class="viewer-stage"><img id="viewer-img" alt=""></div>
     <div class="viewer-foot">
       <p id="viewer-caption" style="margin:0;max-width:70ch"></p>
       <div class="viewer-nav">
-        <button class="vbtn" id="viewer-prev" type="button" aria-label="Fotografía anterior">← anterior</button>
-        <button class="vbtn" id="viewer-next" type="button" aria-label="Fotografía siguiente">siguiente →</button>
+        <button class="vbtn" id="viewer-prev" type="button" aria-label="Fotografía anterior">← Anterior</button>
+        <button class="vbtn" id="viewer-next" type="button" aria-label="Fotografía siguiente">Siguiente →</button>
       </div>
     </div>
   </div>
