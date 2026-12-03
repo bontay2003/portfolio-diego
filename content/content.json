@@ -1,0 +1,401 @@
+{
+  "site": {
+    "name": "Diego Delgado Lerma",
+    "role": "Periodista y fotógrafo",
+    "location": "Madrid, España",
+    "intro": "Imagen, texto y deporte. Cuento historias con la cámara o con las palabras: escritura, fotografía, edición y creación audiovisual.",
+    "portrait": "assets/img/diego-perfil.jpg",
+    "featured": {
+      "collection": "pignoise-movistar-arena",
+      "image": 0
+    }
+  },
+  "categories": [
+    {
+      "id": "carreras",
+      "name": "Carreras",
+      "description": "Motor y competición: del Hard Enduro a MotoGP."
+    },
+    {
+      "id": "conciertos",
+      "name": "Conciertos",
+      "description": "Directos, crónicas y fotografía de escenario."
+    },
+    {
+      "id": "coberturas",
+      "name": "Coberturas",
+      "description": "Festivales, eventos, entrevistas y reportajes."
+    }
+  ],
+  "collections": [
+    {
+      "id": "la-plazuela-movistar-arena",
+      "title": "La Plazuela",
+      "category": "conciertos",
+      "place": "Movistar Arena, Madrid",
+      "date": "2026-11",
+      "description": "La dupla granadina en directo en el Movistar Arena. Fotografías publicadas junto a la crónica en El Generacional.",
+      "article": "https://elgeneracionalpost.com/cultura/musica/2026/1129/293359/la-plazuela-y-como-reivindicar-lo-de-toda-la-vida-desde-cuando-nos-da-miedo-mostrar-lo-que-sentimos.html",
+      "images": [
+        {
+          "src": "assets/img/obra/plazuela-1.jpg",
+          "caption": "Manuel Hidalgo Sierra (El Indio) y Luis Abril Martín (El Nitro), integrantes de La Plazuela, durante su concierto en el Movistar Arena",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/plazuela-2.jpg",
+          "caption": "Manuel Hidalgo Sierra (El Indio) y Luis Abril Martín (El Nitro), integrantes de La Plazuela, durante su concierto en el Movistar Arena",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/plazuela-3.jpg",
+          "caption": "La dupla granadina bajo la luz del recinto madrileño",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        }
+      ],
+      "cover": 0
+    },
+    {
+      "id": "israel-b-la-riviera",
+      "title": "Israel B",
+      "category": "conciertos",
+      "place": "La Riviera, Madrid",
+      "date": "2025-04",
+      "description": "Presentación en directo de «Mi Propio Peor Enemigo» en La Riviera, con Cruz Cafuné, Ergo Pro, Ill Pekeño y Dano como invitados.",
+      "article": "https://elgeneracionalpost.com/cultura/musica/2025/0404/213129/israel-b-un-hombre-solo-con-todo-un-ejercito-en-madrid.html",
+      "images": [
+        {
+          "src": "assets/img/obra/israelb-1.jpg",
+          "caption": "Israel B, en su concierto en La Riviera",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/israelb-2.jpg",
+          "caption": "Israel B, en la Riviera",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/israelb-3.jpg",
+          "caption": "Ergo Pro, Israel B y Cruz Cafuné, en la Riviera",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/israelb-4.jpg",
+          "caption": "Israel B, Ill Pekeño y Dano, en la Riviera",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        }
+      ],
+      "cover": 0
+    },
+    {
+      "id": "pignoise-movistar-arena",
+      "title": "Pignoise",
+      "category": "conciertos",
+      "place": "Movistar Arena, Madrid",
+      "date": "2025-03",
+      "description": "Veinte años de banda celebrados en un Movistar Arena lleno.",
+      "article": "https://elgeneracionalpost.com/cultura/musica/2025/0309/206650/pignoise-llena-y-emociona-el-movistar-arena-en-su-gira-de-aniversario.html",
+      "images": [
+        {
+          "src": "assets/img/obra/pignoise-7942.jpg",
+          "caption": "El grupo madrileño, Pignoise, en la primera canción del concierto",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/pignoise-7859.jpg",
+          "caption": "Álvaro Benito, vocalista de Pignoise, cantando en el Movistar Arena",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/pignoise-7829.jpg",
+          "caption": "Álvaro Benito, vocalista y guitarrista de Pignoise, en el Movistar Arena",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/pignoise-7836.jpg",
+          "caption": "Pablo Alonso, bajista de Pignoise, en el Movistar Arena",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/pignoise-7967.jpg",
+          "caption": "Álvaro Benito agradeciendo al público",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        }
+      ],
+      "cover": 0
+    }
+  ],
+  "writing": [
+    {
+      "id": "la-plazuela-y-como-reivindicar-lo-de-toda-la-vida-desde-cuan",
+      "title": "La Plazuela y cómo reivindicar lo de toda la vida: \"¿Desde cuándo nos da miedo mostrar lo que sentimos?\"",
+      "outlet": "El Generacional",
+      "section": "Música",
+      "date": "2026-11-29",
+      "category": "conciertos",
+      "excerpt": "La banda andaluza brilló, emocionó, y reivindicó a partes iguales ante 8.000 espectadores. Y también, vistiendo por la educación pública, dio espacio a la política",
+      "url": "https://elgeneracionalpost.com/cultura/musica/2026/1129/293359/la-plazuela-y-como-reivindicar-lo-de-toda-la-vida-desde-cuando-nos-da-miedo-mostrar-lo-que-sentimos.html",
+      "image": ""
+    },
+    {
+      "id": "el-madrid-y-los-periodistas-una-guerra-interminable",
+      "title": "El Madrid y los periodistas, una guerra interminable",
+      "outlet": "El Generacional",
+      "section": "Deportes",
+      "date": "2026-09-24",
+      "category": "coberturas",
+      "excerpt": "El periodista Juanma Castaño ha sido reprochado en un comunicado oficial del club blanco por comparar a Realmadrid TV con el Diario Gara. El conductor del Partidazo de COPE ha respondido acto seguido: \"Pido disculpas, pero mi opinión sigue siendo exactamente la misma\"",
+      "url": "https://elgeneracionalpost.com/deportes/2026/0924/285104/el-madrid-y-los-periodistas-una-guerra-interminable.html",
+      "image": ""
+    },
+    {
+      "id": "javier-esteban-ceo-de-iconica-en-el-negocio-musical-es-primo",
+      "title": "Javier Esteban, CEO de Icónica Santalucía Sevilla Fest: \"En el negocio musical, es primordial que todos los medios tengan su sitio\"",
+      "outlet": "El Generacional",
+      "section": "Música",
+      "date": "2026-06-02",
+      "category": "coberturas",
+      "excerpt": "En apenas seis años, el Icónica Santalucía Sevilla Fest ha pasado de ser una apuesta a convertirse en el festival con mayor asistencia registrada de la historia de España. ",
+      "url": "https://elgeneracionalpost.com/cultura/musica/2026/0602/277221/javier-esteban-ceo-de-iconica-en-el-negocio-musical-es-primordial-que-todos-los-medios-tengan-su-sitio.html",
+      "image": ""
+    },
+    {
+      "id": "lo-de-madrid-y-elrow-es-una-oda-a-la-conexion",
+      "title": "Lo de Madrid y elrow es una oda a la conexión",
+      "outlet": "El Generacional",
+      "section": "Música",
+      "date": "2026-05-05",
+      "category": "coberturas",
+      "excerpt": "El festival internacional de electrónica elrow Town culminó su quinta edición consecutiva, segunda en Torrejón de Ardoz, como acostumbra: récords, impactos y la consagración como la \"ilustre villa\" del techno.",
+      "url": "https://elgeneracionalpost.com/cultura/musica/2026/0505/274611/lo-de-madrid-y-elrow-es-una-oda-a-la-conexion.html",
+      "image": ""
+    },
+    {
+      "id": "chico-blanco-sorprende-en-madrid-de-la-mano-de-estrella-gali",
+      "title": "Chico Blanco sorprende en Madrid de la mano de Estrella Galicia",
+      "outlet": "El Generacional",
+      "section": "Música",
+      "date": "2026-01-20",
+      "category": "conciertos",
+      "excerpt": "Café Berlín 360º reinventa el directo en Madrid con un escenario central impulsado por SON Estrella Galicia.",
+      "url": "https://elgeneracionalpost.com/cultura/musica/2026/0120/260319/chico-blanco-sorprende-en-madrid-de-la-mano-de-estrella-galicia.html",
+      "image": ""
+    },
+    {
+      "id": "natos-y-waor-decalogo-de-como-llevar-la-musica-underground-a",
+      "title": "Natos y Waor: decálogo de cómo llevar la música underground a lo más alto",
+      "outlet": "El Generacional",
+      "section": "Cultura",
+      "date": "2025-06-08",
+      "category": "conciertos",
+      "excerpt": "Un Estadio Metropolitano a rebosar albergó un nuevo capítulo para la historia del rap, con Natos y Waor como escritores",
+      "url": "https://elgeneracionalpost.com/cultura/2025/0608/226187/natos-y-waor-decalogo-de-como-llevar-la-musica-underground-a-lo-mas-alto.html",
+      "image": ""
+    },
+    {
+      "id": "natos-y-waor-a-esos-fer-y-gonzalo-de-hace-15-anos-les-diriam",
+      "title": "Natos y Waor: \"A esos Fer y Gonzalo de hace 15 años les diríamos que se equivoquen todo lo se tengan que equivocar\"",
+      "outlet": "El Generacional",
+      "section": "Música",
+      "date": "2025-06-06",
+      "category": "conciertos",
+      "excerpt": "A pocas horas del concierto más importante de su carrera, Natos y Waor ofrecieron una rueda de prensa desde el Estadio Metropolitano",
+      "url": "https://elgeneracionalpost.com/cultura/musica/2025/0606/226398/natos-y-waor-a-esos-fer-y-gonzalo-de-hace-15-anos-les-diriamos-que-se-equivoquen-todo-lo-se-tengan-que-equivocar.html",
+      "image": ""
+    },
+    {
+      "id": "elrow-town-madrid-se-corona-musica-arte-y-caos-controlado-en",
+      "title": "Elrow Town Madrid se corona: música, arte y caos controlado en Torrejón de Ardoz",
+      "outlet": "El Generacional",
+      "section": "Cultura",
+      "date": "2025-05-03",
+      "category": "coberturas",
+      "excerpt": "Más de 35.000 personas vivieron una jornada inolvidable de música electrónica en la nueva sede de Torrejón de Ardoz de elrow Town",
+      "url": "https://elgeneracionalpost.com/cultura/2025/0503/218851/elrow-town-madrid-se-corona-musica-arte-y-caos-controlado-en-torrejon-de-ardoz.html",
+      "image": ""
+    },
+    {
+      "id": "israel-b-un-hombre-solo-con-todo-un-ejercito-en-madrid",
+      "title": "Israel B: un hombre solo con todo un ejército en Madrid",
+      "outlet": "El Generacional",
+      "section": "Música",
+      "date": "2025-04-04",
+      "category": "conciertos",
+      "excerpt": "Israel B arrasó en La Riviera repasando toda su carrera, acompañado de grandes nombres como Ébano, Cruz Cafuné y Ergo Pro.",
+      "url": "https://elgeneracionalpost.com/cultura/musica/2025/0404/213129/israel-b-un-hombre-solo-con-todo-un-ejercito-en-madrid.html",
+      "image": ""
+    },
+    {
+      "id": "israel-b-estrenara-mi-propio-peor-enemigo-por-primera-vez-en",
+      "title": "Israel B estrenará 'Mi Propio Peor Enemigo' por primera vez en Madrid",
+      "outlet": "El Generacional",
+      "section": "Cultura",
+      "date": "2025-03-23",
+      "category": "conciertos",
+      "excerpt": "El emblemático rapero, Israel B, anuncia la antepenúltima fecha de su gira: toda una Sala de La Riviera en el contexto de Sound Isidro 2025",
+      "url": "https://elgeneracionalpost.com/cultura/2025/0323/209816/israel-b-estrenara-mi-propio-peor-enemigo-por-primera-vez-en-madrid.html",
+      "image": ""
+    },
+    {
+      "id": "pignoise-llena-y-emociona-el-movistar-arena-en-su-gira-de-an",
+      "title": "Veinte años y un concierto para la posteridad: Pignoise llena y emociona el Movistar Arena en su gira de aniversario",
+      "outlet": "El Generacional",
+      "section": "Música",
+      "date": "2025-03-09",
+      "category": "conciertos",
+      "excerpt": "Veinte años y un concierto para la posteridad: Pignoise llena y emociona el Movistar Arena en su gira de aniversario",
+      "url": "https://elgeneracionalpost.com/cultura/musica/2025/0309/206650/pignoise-llena-y-emociona-el-movistar-arena-en-su-gira-de-aniversario.html",
+      "image": ""
+    },
+    {
+      "id": "los-monitores-o-la-educacion-fuera-de-las-aulas",
+      "title": "Los monitores o la educación fuera de las aulas",
+      "outlet": "El Generacional",
+      "section": "Cultura",
+      "date": "2024-11-21",
+      "category": "coberturas",
+      "excerpt": "La realidad de los monitores es más compleja de lo que se cree. Con frecuencia mal formados y mal pagados, dejan una huella silenciosa pero imborrable en las futuras generaciones, una de la que a veces no son conscientes",
+      "url": "https://elgeneracionalpost.com/actualidad/sociedad-actualidad/2024/1121/177741/los-monitores-o-la-educacion-fuera-de-las-aulas.html",
+      "image": ""
+    },
+    {
+      "id": "time-warp-festival-el-techno-internacional-llega-a-madrid",
+      "title": "Time Warp Festival: el techno internacional llega a Madrid",
+      "outlet": "El Generacional",
+      "section": "Música",
+      "date": "2024-10-02",
+      "category": "coberturas",
+      "excerpt": "Los pabellones de IFEMA albergarán por primera vez en España el evento internacional de música electrónica Time Warp Festival",
+      "url": "https://elgeneracionalpost.com/cultura/musica/2024/1002/169028/time-warp-festival-el-techno-internacional-llega-a-madrid.html",
+      "image": ""
+    },
+    {
+      "id": "regresos-y-renovaciones-en-moto-gp",
+      "title": "Regresos y renovaciones en Moto GP",
+      "outlet": "El Generacional",
+      "section": "Deportes",
+      "date": "2024-09-25",
+      "category": "carreras",
+      "excerpt": "La cuenta oficial de Moto GP ha anunciado la continuidad del Gran Premio de Portugal por dos años más, pese a los rumores de suspensión",
+      "url": "https://elgeneracionalpost.com/deportes/2024/0925/167223/regresos-y-renovaciones-en-moto-gp.html",
+      "image": ""
+    },
+    {
+      "id": "somkiat-chantra-remplaza-a-nakagami-en-lcr-honda-y-da-forma-",
+      "title": "Somkiat Chantra remplaza a Nakagami en LCR Honda y da forma al plantel de 2025",
+      "outlet": "El Generacional",
+      "section": "Deportes",
+      "date": "2024-08-29",
+      "category": "carreras",
+      "excerpt": "Somkiat Chantra se convertirá en el primer corredor de su país en competir en la categoría reina, con LCR Honda en 2025",
+      "url": "https://elgeneracionalpost.com/deportes/2024/0829/162305/somkiat-chantra-remplaza-a-nakagami-en-lcr-honda-y-da-forma-al-plantel-de-2025.html",
+      "image": ""
+    },
+    {
+      "id": "marquez-descarta-a-pramac-y-agita-el-mercado-de-motogp",
+      "title": "Márquez descarta a Pramac y agita el mercado de MotoGP",
+      "outlet": "El Generacional",
+      "section": "Deportes",
+      "date": "2024-05-31",
+      "category": "carreras",
+      "excerpt": "Marc Márquez descarta la opción de Prima Pramac Racing para el año que viene y agita el mercado movido de MotoGP",
+      "url": "https://elgeneracionalpost.com/deportes/2024/0531/151194/marquez-descarta-a-pramac-y-agita-el-mercado-de-motogp.html",
+      "image": ""
+    },
+    {
+      "id": "madrid-se-llena-de-extravagancia-con-la-tercera-edicion-de-e",
+      "title": "Madrid se llena de extravagancia con la tercera edición de ElRow Town",
+      "outlet": "El Generacional",
+      "section": "Cultura",
+      "date": "2024-04-29",
+      "category": "coberturas",
+      "excerpt": "El festival de música electrónica más popular de España aterrizó por tercer año consecutivo en la Feria de Madrid Los días 27 y 28 de abril el recinto ferial de IFEMA de Madrid ha albergado uno de los festivales de música electrónica más importantes y extravagantes del mundo. Y es que en la tercera edición […]",
+      "url": "https://elgeneracionalpost.com/cultura/2024/0429/145272/madrid-se-llena-de-extravagancia-con-la-tercera-edicion-de-elrow-town.html",
+      "image": ""
+    },
+    {
+      "id": "premios-nacionales-marketing-2024",
+      "title": "Gala de los Premios Nacionales del Marketing 2024",
+      "outlet": "Infoperiodistas",
+      "section": "Cobertura",
+      "date": "2024",
+      "category": "coberturas",
+      "excerpt": "",
+      "url": "",
+      "image": "",
+      "pending": true
+    }
+  ],
+  "experience": [
+    {
+      "id": "diario-as",
+      "org": "Diario AS",
+      "role": "Redactor digital",
+      "period": "Febrero 2025 – Octubre 2025",
+      "description": "Redacción en la sección de Actualidad: noticias de Sociedad, Política, Ciencia, Economía y Sorteos. Entrevistas a figuras de redes sociales y de la música, entre ellas los fotógrafos Eugenio Recuenco y Samuel Nacar y los artistas Teo Lucadamo y Guitarricadelafuente."
+    },
+    {
+      "id": "el-generacional",
+      "org": "El Generacional",
+      "role": "Colaborador, redactor, cronista y fotógrafo",
+      "period": "2024 – Actualidad",
+      "description": "Cobertura de eventos y contenido para redes sociales: ElRow Town Madrid, Time Warp Festival, la final internacional de Red Bull Batalla 2024 y conciertos en salas como La Riviera o el Movistar Arena."
+    },
+    {
+      "id": "infoperiodistas",
+      "org": "Infoperiodistas",
+      "role": "Redactor digital",
+      "period": "Abril 2024 – Septiembre 2024",
+      "description": "Redacción digital y gestión de bases de datos. Cobertura de la Gala de los Premios Nacionales del Marketing 2024."
+    },
+    {
+      "id": "el-arco",
+      "org": "El Arco",
+      "role": "Podcast propio y creación de contenido",
+      "period": "2021 – Actualidad",
+      "description": "Podcast y gestión de redes de El Arco (@elarcopod) en TikTok, Spotify, Instagram, YouTube y X."
+    },
+    {
+      "id": "endurodesinquieto",
+      "org": "EnduroDesinquieto",
+      "role": "Creación de contenido audiovisual",
+      "period": "2018 – Actualidad",
+      "description": "Organización y contenido de vídeo para redes del canal de YouTube de Hard Enduro: grabación de los vídeos, reportajes fotográficos y entrevistas del deporte."
+    }
+  ],
+  "education": [
+    {
+      "id": "uc3m",
+      "org": "Universidad Carlos III de Madrid",
+      "role": "Grado en Periodismo",
+      "period": "2021 – 2025"
+    },
+    {
+      "id": "ub",
+      "org": "Universitat de Barcelona",
+      "role": "Grado en Comunicación e Industrias Culturales",
+      "period": "Septiembre 2023 – Enero 2024"
+    }
+  ],
+  "contact": {
+    "email": "diegodelgadolerma@gmail.com",
+    "phone": "+34 663 35 06 78",
+    "links": [
+      {
+        "label": "Instagram",
+        "handle": "@diegoodelgao",
+        "url": "https://www.instagram.com/diegoodelgao"
+      },
+      {
+        "label": "LinkedIn",
+        "handle": "Diego Delgado Lerma",
+        "url": "https://www.linkedin.com/in/diego-delgado-lerma-93a8a2358/"
+      },
+      {
+        "label": "El Generacional",
+        "handle": "Firma de autor",
+        "url": "https://elgeneracionalpost.com/author/diegolerma277"
+      }
+    ]
+  }
+}
