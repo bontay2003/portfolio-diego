@@ -40,11 +40,11 @@ Por defecto el panel apunta a `bontay2003/portfolio-diego`, rama `main` (editabl
 
 - Trayectoria, formación, retrato y contacto: la web anterior de Diego (portfolio-diego-delgado.vercel.app).
 - Escritos: sus 17 artículos firmados en El Generacional (página de autor `elgeneracionalpost.com/author/diegolerma277`), con entradilla original.
-- Fotografías: solo las publicadas en El Generacional con crédito «Diego Delgado Lerma (@diegoodelgao)» (Israel B, Pignoise, La Plazuela).
+- Fotografías: solo las publicadas en El Generacional con crédito a «Diego Delgado Lerma» / «@diegoodelgao» (85 encontradas en su biblioteca de medios, también en artículos firmados por otros redactores). Conciertos: La Plazuela, Israel B, Pignoise, Leiva, Enol, Vanesa Martín, Antonio Orozco, Diego 900. Coberturas: Red Bull Batalla 2024, concentración por Palestina (selección de 14 de 46), acampada por la vivienda en Sol, entrevista a Julieta.
 
 ### Pendiente
 
-- Fotos de **carreras** (EnduroDesinquieto, motor) y de **coberturas**: las salas aparecen como «sala en montaje» hasta que se suban.
+- Fotos de **carreras** (EnduroDesinquieto, motor): Instagram exige iniciar sesión para ver el perfil, así que no se pudieron descargar. Súbelas desde el panel (Colecciones → nueva colección en «Carreras»).
 - Piezas de **Diario AS** e **Infoperiodistas**: sus webs bloquean la búsqueda automática; añadir los enlaces desde el panel. La gala de los Premios Nacionales del Marketing 2024 figura como «enlace pendiente».
 
 ## Formulario de peticiones

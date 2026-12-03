@@ -50,7 +50,7 @@
         },
         {
           "src": "assets/img/obra/plazuela-2.jpg",
-          "caption": "Manuel Hidalgo Sierra (El Indio) y Luis Abril Martín (El Nitro), integrantes de La Plazuela, durante su concierto en el Movistar Arena",
+          "caption": "De izquierda a derecha, El Indio y El Nitro, integrantes de La Plazuela, durante su concierto en el Movistar Arena",
           "credit": "Diego Delgado Lerma (@diegoodelgao)",
           "full": "assets/img/obra/hd/plazuela-2.jpg"
         },
@@ -59,6 +59,12 @@
           "caption": "La dupla granadina bajo la luz del recinto madrileño",
           "credit": "Diego Delgado Lerma (@diegoodelgao)",
           "full": "assets/img/obra/hd/plazuela-3.jpg"
+        },
+        {
+          "src": "assets/img/obra/la-extra-1.jpg",
+          "full": "assets/img/obra/hd/la-extra-1.jpg",
+          "caption": "La dupla granadina bajo la luz del recinto madrileño",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
         }
       ],
       "cover": 0
@@ -95,6 +101,12 @@
           "caption": "Israel B, Ill Pekeño y Dano, en la Riviera",
           "credit": "Diego Delgado Lerma (@diegoodelgao)",
           "full": "assets/img/obra/hd/israelb-4.jpg"
+        },
+        {
+          "src": "assets/img/obra/israel-extra-1.jpg",
+          "full": "assets/img/obra/hd/israel-extra-1.jpg",
+          "caption": "Ergo Pro, Israel B e Ill Pekeño, en la Riviera",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
         }
       ],
       "cover": 0
@@ -137,9 +149,363 @@
           "caption": "Álvaro Benito agradeciendo al público",
           "credit": "Diego Delgado Lerma (@diegoodelgao)",
           "full": "assets/img/obra/hd/pignoise-7967.jpg"
+        },
+        {
+          "src": "assets/img/obra/pignoise-extra-1.jpg",
+          "full": "assets/img/obra/hd/pignoise-extra-1.jpg",
+          "caption": "Pignoise en pleno concierto",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
         }
       ],
       "cover": 0
+    },
+    {
+      "id": "leiva-movistar-arena",
+      "title": "Leiva",
+      "category": "conciertos",
+      "place": "Movistar Arena, Madrid",
+      "date": "2026-10",
+      "description": "Cierre del «Tour Gigante» en Madrid.",
+      "article": "https://elgeneracionalpost.com/cultura/2026/1002/286312/leiva-tour-gigante-concierto-madrid.html",
+      "cover": 0,
+      "images": [
+        {
+          "src": "assets/img/obra/leiva-movistar-arena-1.jpg",
+          "full": "assets/img/obra/hd/leiva-movistar-arena-1.jpg",
+          "caption": "Leiva durante su concierto en el Movistar Arena",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/leiva-movistar-arena-2.jpg",
+          "full": "assets/img/obra/hd/leiva-movistar-arena-2.jpg",
+          "caption": "José Miguel Conejo Torres, conocido como Leiva, tocando su guitarra en el Movistar Arena",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/leiva-movistar-arena-3.jpg",
+          "full": "assets/img/obra/hd/leiva-movistar-arena-3.jpg",
+          "caption": "Leiva durante su actuación",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/leiva-movistar-arena-4.jpg",
+          "full": "assets/img/obra/hd/leiva-movistar-arena-4.jpg",
+          "caption": "El público del Movistar Arena esperando la aparición de Leiva",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/leiva-movistar-arena-5.jpg",
+          "full": "assets/img/obra/hd/leiva-movistar-arena-5.jpg",
+          "caption": "Parte de la banda de Leiva durante el concierto",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/leiva-movistar-arena-6.jpg",
+          "full": "assets/img/obra/hd/leiva-movistar-arena-6.jpg",
+          "caption": "Leiva y su banda",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/leiva-movistar-arena-7.jpg",
+          "full": "assets/img/obra/hd/leiva-movistar-arena-7.jpg",
+          "caption": "Leiva mirando su guitarra mientras la toca",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/leiva-movistar-arena-8.jpg",
+          "full": "assets/img/obra/hd/leiva-movistar-arena-8.jpg",
+          "caption": "Leiva y su banda durante el concierto",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/leiva-movistar-arena-9.jpg",
+          "full": "assets/img/obra/hd/leiva-movistar-arena-9.jpg",
+          "caption": "Leiva tocando la armónica en una de sus actuaciones del concierto",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        }
+      ]
+    },
+    {
+      "id": "enol-la-riviera",
+      "title": "Enol",
+      "category": "conciertos",
+      "place": "La Riviera, Madrid",
+      "date": "2025-02",
+      "description": "Primera fecha del «Una Casa Con Jardín Tour» en La Riviera.",
+      "article": "https://elgeneracionalpost.com/cultura/2025/0217/200606/enol-convierte-la-riviera-en-una-casa-con-jardin.html",
+      "cover": 0,
+      "images": [
+        {
+          "src": "assets/img/obra/enol-la-riviera-1.jpg",
+          "full": "assets/img/obra/hd/enol-la-riviera-1.jpg",
+          "caption": "Enol en el escenario de la Sala La Riviera",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/enol-la-riviera-2.jpg",
+          "full": "assets/img/obra/hd/enol-la-riviera-2.jpg",
+          "caption": "Enol junto a su banda",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/enol-la-riviera-3.jpg",
+          "full": "assets/img/obra/hd/enol-la-riviera-3.jpg",
+          "caption": "Enol durante el concierto de Madrid de Una casa con jardín Tour",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/enol-la-riviera-4.jpg",
+          "full": "assets/img/obra/hd/enol-la-riviera-4.jpg",
+          "caption": "Enol junto al público durante su primera fecha de Casa con Jardín Tour",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/enol-la-riviera-5.jpg",
+          "full": "assets/img/obra/hd/enol-la-riviera-5.jpg",
+          "caption": "El artista asturiano siendo fotografiado por sus fans",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        }
+      ]
+    },
+    {
+      "id": "vanesa-martin-movistar-arena",
+      "title": "Vanesa Martín",
+      "category": "conciertos",
+      "place": "Movistar Arena, Madrid",
+      "date": "2025-10",
+      "description": "",
+      "article": "https://elgeneracionalpost.com/cultura/musica/2025/1005/241772/vanesa-martin-un-hogar-en-el-corazon-de-madrid.html",
+      "cover": 0,
+      "images": [
+        {
+          "src": "assets/img/obra/vanesa-martin-movistar-arena-1.jpg",
+          "full": "assets/img/obra/hd/vanesa-martin-movistar-arena-1.jpg",
+          "caption": "Vanesa Martín en el Movistar Arena",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        }
+      ]
+    },
+    {
+      "id": "antonio-orozco",
+      "title": "Antonio Orozco",
+      "category": "conciertos",
+      "place": "Madrid",
+      "date": "2025-12",
+      "description": "Concierto de sus 25 años de carrera.",
+      "article": "https://elgeneracionalpost.com/cultura/musica/2025/1211/253801/antonio-orozco-emociona-madrid-con-un-viaje-por-sus-25-anos-de-carrera.html",
+      "cover": 0,
+      "images": [
+        {
+          "src": "assets/img/obra/antonio-orozco-1.jpg",
+          "full": "assets/img/obra/hd/antonio-orozco-1.jpg",
+          "caption": "Antonio Orozco",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        }
+      ]
+    },
+    {
+      "id": "diego-900-la-espalda-del-sol",
+      "title": "Diego 900",
+      "category": "conciertos",
+      "place": "Madrid",
+      "date": "2024-11",
+      "description": "Concierto final de la gira «La Espalda del Sol».",
+      "article": "https://elgeneracionalpost.com/cultura/musica/2024/1111/177885/diego-900-brilla-en-el-fin-de-gira-de-la-espalda-del-sol.html",
+      "cover": 0,
+      "images": [
+        {
+          "src": "assets/img/obra/diego-900-la-espalda-del-sol-1.jpg",
+          "full": "assets/img/obra/hd/diego-900-la-espalda-del-sol-1.jpg",
+          "caption": "Diego 900 cantando en el concierto final de La Espalda del Sol",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        }
+      ]
+    },
+    {
+      "id": "red-bull-batalla-2024",
+      "title": "Red Bull Batalla 2024 · Final internacional",
+      "category": "coberturas",
+      "place": "WiZink Center, Madrid",
+      "date": "2024-12",
+      "description": "Final internacional de Red Bull Batalla 2024.",
+      "article": "https://elgeneracionalpost.com/cultura/2024/1202/183515/final-internacional-de-red-bull-batalla-2024-sorpresas-y-polemicas.html",
+      "cover": 0,
+      "images": [
+        {
+          "src": "assets/img/obra/red-bull-batalla-2024-1.jpg",
+          "full": "assets/img/obra/hd/red-bull-batalla-2024-1.jpg",
+          "caption": "Chuty proclamado campeón internacional de Red Bull Batalla 2024",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/red-bull-batalla-2024-2.jpg",
+          "full": "assets/img/obra/hd/red-bull-batalla-2024-2.jpg",
+          "caption": "Chuty y Gazir en la gran Final Internacional de Red Bull Batalla 2024",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/red-bull-batalla-2024-3.jpg",
+          "full": "assets/img/obra/hd/red-bull-batalla-2024-3.jpg",
+          "caption": "Final internacional de Red Bull Batalla 2024",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/red-bull-batalla-2024-4.jpg",
+          "full": "assets/img/obra/hd/red-bull-batalla-2024-4.jpg",
+          "caption": "Logo de la final Internacional de Red Bull Batalla 2024 en el Wizink Center",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/red-bull-batalla-2024-5.jpg",
+          "full": "assets/img/obra/hd/red-bull-batalla-2024-5.jpg",
+          "caption": "Anuncio de Chuty como ganador de la Red Bull Batlla Internacional 2024",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        }
+      ]
+    },
+    {
+      "id": "concentracion-palestina-madrid",
+      "title": "Concentración por Palestina",
+      "category": "coberturas",
+      "place": "Madrid",
+      "date": "2025-10",
+      "description": "Concentración en Madrid con motivo del genocidio en Gaza y de apoyo a Palestina.",
+      "article": "",
+      "cover": 0,
+      "images": [
+        {
+          "src": "assets/img/obra/concentracion-palestina-madrid-1.jpg",
+          "full": "assets/img/obra/hd/concentracion-palestina-madrid-1.jpg",
+          "caption": "Manifestantes durante la concentración de este miércoles en Madrid con motivo del genocidio en Gaza y apoyo a Palestina",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/concentracion-palestina-madrid-2.jpg",
+          "full": "assets/img/obra/hd/concentracion-palestina-madrid-2.jpg",
+          "caption": "Manifestantes durante la concentración de este miércoles en Madrid con motivo del genocidio en Gaza y apoyo a Palestina",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/concentracion-palestina-madrid-3.jpg",
+          "full": "assets/img/obra/hd/concentracion-palestina-madrid-3.jpg",
+          "caption": "Manifestantes durante la concentración de este miércoles en Madrid con motivo del genocidio en Gaza y apoyo a Palestina",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/concentracion-palestina-madrid-4.jpg",
+          "full": "assets/img/obra/hd/concentracion-palestina-madrid-4.jpg",
+          "caption": "Manifestantes durante la concentración de este miércoles en Madrid con motivo del genocidio en Gaza y apoyo a Palestina",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/concentracion-palestina-madrid-5.jpg",
+          "full": "assets/img/obra/hd/concentracion-palestina-madrid-5.jpg",
+          "caption": "Manifestantes durante la concentración de este miércoles en Madrid con motivo del genocidio en Gaza y apoyo a Palestina",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/concentracion-palestina-madrid-6.jpg",
+          "full": "assets/img/obra/hd/concentracion-palestina-madrid-6.jpg",
+          "caption": "Manifestantes durante la concentración de este miércoles en Madrid con motivo del genocidio en Gaza y apoyo a Palestina",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/concentracion-palestina-madrid-7.jpg",
+          "full": "assets/img/obra/hd/concentracion-palestina-madrid-7.jpg",
+          "caption": "Manifestantes durante la concentración de este miércoles en Madrid con motivo del genocidio en Gaza y apoyo a Palestina",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/concentracion-palestina-madrid-8.jpg",
+          "full": "assets/img/obra/hd/concentracion-palestina-madrid-8.jpg",
+          "caption": "Manifestantes durante la concentración de este miércoles en Madrid con motivo del genocidio en Gaza y apoyo a Palestina",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/concentracion-palestina-madrid-9.jpg",
+          "full": "assets/img/obra/hd/concentracion-palestina-madrid-9.jpg",
+          "caption": "Manifestantes durante la concentración de este miércoles en Madrid con motivo del genocidio en Gaza y apoyo a Palestina",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/concentracion-palestina-madrid-10.jpg",
+          "full": "assets/img/obra/hd/concentracion-palestina-madrid-10.jpg",
+          "caption": "Manifestantes durante la concentración de este miércoles en Madrid con motivo del genocidio en Gaza y apoyo a Palestina",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/concentracion-palestina-madrid-11.jpg",
+          "full": "assets/img/obra/hd/concentracion-palestina-madrid-11.jpg",
+          "caption": "Manifestantes durante la concentración de este miércoles en Madrid con motivo del genocidio en Gaza y apoyo a Palestina",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/concentracion-palestina-madrid-12.jpg",
+          "full": "assets/img/obra/hd/concentracion-palestina-madrid-12.jpg",
+          "caption": "Manifestantes durante la concentración de este miércoles en Madrid con motivo del genocidio en Gaza y apoyo a Palestina",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/concentracion-palestina-madrid-13.jpg",
+          "full": "assets/img/obra/hd/concentracion-palestina-madrid-13.jpg",
+          "caption": "Manifestantes durante la concentración de este miércoles en Madrid con motivo del genocidio en Gaza y apoyo a Palestina",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/concentracion-palestina-madrid-14.jpg",
+          "full": "assets/img/obra/hd/concentracion-palestina-madrid-14.jpg",
+          "caption": "Manifestantes durante la concentración de este miércoles en Madrid con motivo del genocidio en Gaza y apoyo a Palestina",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        }
+      ]
+    },
+    {
+      "id": "acampada-vivienda-sol",
+      "title": "Acampada por la vivienda en Sol",
+      "category": "coberturas",
+      "place": "Puerta del Sol, Madrid",
+      "date": "2026-10",
+      "description": "Acampada por la vivienda en la Puerta del Sol y homenaje a Maricarmen.",
+      "article": "https://elgeneracionalpost.com/actualidad/2026/0928/285790/vibras-del-15m-dos-generaciones-de-activistas-acampan-en-sol.html",
+      "cover": 0,
+      "images": [
+        {
+          "src": "assets/img/obra/acampada-vivienda-sol-1.jpg",
+          "full": "assets/img/obra/hd/acampada-vivienda-sol-1.jpg",
+          "caption": "Fotografía de la acampada por la vivienda en Sol",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/acampada-vivienda-sol-2.jpg",
+          "full": "assets/img/obra/hd/acampada-vivienda-sol-2.jpg",
+          "caption": "Alicia del Río compadece ante los medios en la acampada en Sol",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        },
+        {
+          "src": "assets/img/obra/acampada-vivienda-sol-3.jpg",
+          "full": "assets/img/obra/hd/acampada-vivienda-sol-3.jpg",
+          "caption": "Homenaje en Sol por la muerte de Maricarmen",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        }
+      ]
+    },
+    {
+      "id": "julieta-entrevista",
+      "title": "Julieta · Entrevista",
+      "category": "coberturas",
+      "place": "Madrid",
+      "date": "2025-05",
+      "description": "Retrato durante la entrevista por su disco «23».",
+      "article": "https://elgeneracionalpost.com/cultura/musica/2025/0520/221550/julieta-nuevo-disco-23-la-artista-reconecta-consigo-misma-en-su-trabajo-mas-personal.html",
+      "cover": 0,
+      "images": [
+        {
+          "src": "assets/img/obra/julieta-entrevista-1.jpg",
+          "full": "assets/img/obra/hd/julieta-entrevista-1.jpg",
+          "caption": "Julieta durante la entrevista",
+          "credit": "Diego Delgado Lerma (@diegoodelgao)"
+        }
+      ]
     }
   ],
   "writing": [

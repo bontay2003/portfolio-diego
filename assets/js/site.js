@@ -309,7 +309,7 @@ function renderRoom(id) {
       ${col.place ? `<span class="k">Lugar</span><span>${esc(col.place)}</span>` : ""}
       ${col.date ? `<span class="k">Fecha</span><span>${esc(fmtDate(col.date))}</span>` : ""}
       <span class="k">Imágenes</span><span>${col.images?.length || 0}</span>
-      ${col.article ? `<span class="k">Texto</span><span><a href="${esc(col.article)}" target="_blank" rel="noopener">Leer la crónica ↗</a></span>` : ""}
+      ${col.article ? `<span class="k">Publicado</span><span><a href="${esc(col.article)}" target="_blank" rel="noopener">Ver la publicación ↗</a></span>` : ""}
     </div>${col.description ? `<p>${esc(col.description)}</p>` : ""}`;
   main.innerHTML = `<article class="room wrap" aria-labelledby="room-t">
     ${pageHead(col.title, { href: `#/fotografia/${col.category}`, label: catName(col.category) }, info)}
