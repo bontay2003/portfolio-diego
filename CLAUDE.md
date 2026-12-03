@@ -13,6 +13,10 @@
 - No inventar nada sobre Diego: trayectoria, proyectos, clientes, cifras, testimonios ni datos de contacto. Lo que falte se marca como pendiente.
 - Usar solo imágenes y trabajos propios o con permiso.
 
+## Estado
+- Stack: estático sin compilación (HTML/CSS/JS). Contenido en `content/content.json`; panel en `/admin/` que publica en GitHub (un commit) → Vercel. Ver README.md.
+- Diego Delgado Lerma: periodista y fotógrafo (Madrid). Categorías: carreras, conciertos, coberturas.
+
 ## Pendiente de definir
-- A qué se dedica Diego y qué trabajos se muestran.
-- Estilo, idiomas, dominio, alojamiento y stack.
+- Fotos de carreras y coberturas; enlaces de piezas en Diario AS e Infoperiodistas.
+- Versión en inglés, dominio propio y repositorio remoto en GitHub.
